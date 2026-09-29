@@ -1,146 +1,134 @@
 {
- "A": {
-  "card": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Sensoji0387.jpg/960px-Sensoji0387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Sensoji0387.jpg",
-   "lic": "Public domain",
-   "score": 9,
-   "note": "仲見世を着物の人たちが歩いている・人が主役"
-  },
-  "detail": [
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tokyo_Cruise_Ship_Himiko.jpg/960px-Tokyo_Cruise_Ship_Himiko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Tokyo Cruise Ship Himiko.jpg",
-    "lic": "CC BY-SA 3.0",
-    "score": 7,
-    "note": "未来的な水上バス「ヒミコ」・コースの目玉"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tokio_Hamarikyu-Garten-20091017-RM-141110.jpg/960px-Tokio_Hamarikyu-Garten-20091017-RM-141110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "File:Tokio Hamarikyu-Garten-20091017-RM-141110.jpg",
-    "lic": "CC BY-SA 4.0",
-    "score": 7,
-    "note": "浜離宮の飛び石を歩く人"
-   }
-  ],
-  "food": [
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Rice_bowl_topped_with_shrimp_tempura_%288281030764%29.jpg/960px-Rice_bowl_topped_with_shrimp_tempura_%288281030764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Rice bowl topped with shrimp tempura (8281030764).jpg",
-    "lic": "CC BY-SA 2.0",
-    "score": 8,
-    "note": "天丼そのもの"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kajikaso_Dinner_Sukiyaki.JPG/960px-Kajikaso_Dinner_Sukiyaki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Kajikaso Dinner Sukiyaki.JPG",
-    "lic": "CC BY-SA 4.0",
-    "score": 8,
-    "note": "すき焼き鍋が湯気を上げている"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/%E5%92%8C%E7%89%9B_%E5%B1%8B%E5%8F%B0_2015_%2831948446406%29.jpg/960px-%E5%92%8C%E7%89%9B_%E5%B1%8B%E5%8F%B0_2015_%2831948446406%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "和牛 屋台 2015 (31948446406).jpg",
-    "lic": "CC BY 2.0",
-    "score": 8,
-    "note": "和牛串の屋台と売り子・場外市場らしさ"
-   }
-  ]
+ "hozomon": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sensoji_temple%2C_Asakusa%2C_Tokyo%2C_Japan.jpg/960px-Sensoji_temple%2C_Asakusa%2C_Tokyo%2C_Japan.jpg",
+  "title": "Sensoji temple, Asakusa, Tokyo, Japan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "alt": "Hozomon gate at the end of Nakamise street, with red maple leaves"
  },
- "B": {
-  "card": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/At_teamLab_Planets_%2848277793276%29.jpg/960px-At_teamLab_Planets_%2848277793276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "At teamLab Planets (48277793276).jpg",
-   "lic": "CC BY-SA 2.0",
-   "score": 10,
-   "note": "クリスタルの部屋で自撮りする2人・9/8ユウキ選定（0番）"
-  },
-  "detail": [
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Japan_2024-04-28_%2853893216070%29.jpg/1280px-Japan_2024-04-28_%2853893216070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "File:Japan 2024-04-28 (53893216070).jpg",
-    "lic": "CC BY 2.0",
-    "score": 9,
-    "note": "空中に浮かぶ蘭と緑の花園・詳細側"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kaisen-don_%288126073697%29.jpg/960px-Kaisen-don_%288126073697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Kaisen-don (8126073697).jpg",
-    "lic": "CC BY 2.0",
-    "score": 9,
-    "note": "色とりどりの海鮮丼"
-   }
-  ],
-  "food": [
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/010_Sushi_master_in_Kyoto%2C_Japan_-_sushi_chef_%E5%AF%BF%E5%8F%B8%E8%81%B7%E4%BA%BA.jpg/960px-010_Sushi_master_in_Kyoto%2C_Japan_-_sushi_chef_%E5%AF%BF%E5%8F%B8%E8%81%B7%E4%BA%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "010 Sushi master in Kyoto, Japan - sushi chef 寿司職人.jpg",
-    "lic": "CC BY 3.0",
-    "score": 9,
-    "note": "寿司職人がカウンターで握っている"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Panfried_Salmon_Nigiri_-_Shira_Nui_AUD4.50_each_%284759206623%29.jpg/960px-Panfried_Salmon_Nigiri_-_Shira_Nui_AUD4.50_each_%284759206623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Panfried Salmon Nigiri - Shira Nui AUD4.50 each (4759206623).jpg",
-    "lic": "CC BY-SA 2.0",
-    "score": 8,
-    "note": "光る握り寿司のアップ"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kaisendon.jpg/960px-Kaisendon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Kaisendon.jpg",
-    "lic": "CC BY-SA 4.0",
-    "score": 9,
-    "note": "海老・いくら・帆立の海鮮丼"
-   }
-  ]
+ "nakamise_gate": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/1_asakusa_sensoji_2011b.JPG/960px-1_asakusa_sensoji_2011b.JPG",
+  "title": "1 asakusa sensoji 2011b.JPG",
+  "lic": "CC BY-SA 4.0",
+  "alt": "Nakamise street crowded with visitors, lanterns and the Hozomon gate ahead"
  },
- "C": {
-  "card": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Traditional_wedding_at_Meiji-jingu%2C_2006-10-29.jpg/960px-Traditional_wedding_at_Meiji-jingu%2C_2006-10-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Traditional wedding at Meiji-jingu, 2006-10-29.jpg",
-   "lic": "CC BY-SA 2.0",
-   "score": 10,
-   "note": "明治神宮の結婚式の行列・赤い傘と着物。日曜の朝に実際に見られる"
-  },
-  "detail": [
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Takeshita_Dori%2C_Harajuku_%2844191369751%29.jpg/960px-Takeshita_Dori%2C_Harajuku_%2844191369751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Takeshita Dori, Harajuku (44191369751).jpg",
-    "lic": "CC BY 2.0",
-    "score": 9,
-    "note": "マリオンクレープの店頭に人だかり"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shibuya_scramble_av_night_from_Stream.jpg/960px-Shibuya_scramble_av_night_from_Stream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Shibuya scramble av night from Stream.jpg",
-    "lic": "CC0",
-    "score": 8,
-    "note": "スクランブル交差点を上から・渡る人が見える"
-   }
-  ],
-  "food": [
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Marion_Cr%C3%AApes_in_Harajuku_Takeshita_2.jpg/960px-Marion_Cr%C3%AApes_in_Harajuku_Takeshita_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Marion Crêpes in Harajuku Takeshita 2.jpg",
-    "lic": "CC0",
-    "score": 9,
-    "note": "手に持ったクレープ・食べている感"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Pork_loin_cutlet_set_meal_of_Katsuya.jpg/960px-Pork_loin_cutlet_set_meal_of_Katsuya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Pork loin cutlet set meal of Katsuya.jpg",
-    "lic": "CC0",
-    "score": 8,
-    "note": "とんかつ定食"
-   },
-   {
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Conveyor_belt_sushi_at_Mashiro_Sushi.jpg/960px-Conveyor_belt_sushi_at_Mashiro_Sushi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Conveyor belt sushi at Mashiro Sushi.jpg",
-    "lic": "CC BY-SA 4.0",
-    "score": 9,
-    "note": "回転寿司のレーンを流れる色とりどりの皿"
-   }
-  ]
+ "nakamise_arcade": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Asakusa_%282363215814%29.jpg/960px-Asakusa_%282363215814%29.jpg",
+  "title": "Asakusa (2363215814).jpg",
+  "lic": "CC BY 2.0",
+  "alt": "Covered Nakamise shopping arcade with red lanterns"
+ },
+ "nakamise_walk": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Asakusa_-_Senso-ji_01_-_approaching_Thunder_Gate_%2815763389632%29.jpg/960px-Asakusa_-_Senso-ji_01_-_approaching_Thunder_Gate_%2815763389632%29.jpg",
+  "title": "Asakusa - Senso-ji 01 - approaching Thunder Gate (15763389632).jpg",
+  "lic": "CC BY-SA 3.0",
+  "alt": "Walking down Nakamise street toward Senso-ji"
+ },
+ "kimono": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/-i---i-_%2853028726383%29.jpg/960px--i---i-_%2853028726383%29.jpg",
+  "title": "-i---i- (53028726383).jpg",
+  "lic": "Public domain",
+  "alt": "Two women in kimono on an Asakusa street, Tokyo Skytree behind"
+ },
+ "watertaxi": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/-i---i-_%2853028726643%29.jpg/960px--i---i-_%2853028726643%29.jpg",
+  "title": "-i---i- (53028726643).jpg",
+  "lic": "Public domain",
+  "alt": "Sightseeing boat passing under a blue arch bridge on the Sumida river"
+ },
+ "hama_teahouse": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Hama-rikyu_garden_against_the_Tokyo_skyline_%2853620865036%29.jpg/960px-Hama-rikyu_garden_against_the_Tokyo_skyline_%2853620865036%29.jpg",
+  "title": "Hama-rikyu garden against the Tokyo skyline (53620865036).jpg",
+  "lic": "CC BY 2.0",
+  "alt": "Hama-rikyu pond with the tea house and Tokyo skyline"
+ },
+ "hama_pond": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Hama-rikyu_garden_in_Tokyo_2.jpg/960px-Hama-rikyu_garden_in_Tokyo_2.jpg",
+  "title": "Hama-rikyu garden in Tokyo 2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "alt": "Hama-rikyu pond and pine trees with towers behind"
+ },
+ "hama_tea": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Green_Tea_Hamarikyu_2017_%28203086323%29.jpeg/960px-Green_Tea_Hamarikyu_2017_%28203086323%29.jpeg",
+  "title": "Green Tea Hamarikyu 2017 (203086323).jpeg",
+  "lic": "CC BY-SA 3.0",
+  "alt": "Green tea and sweets served at Hama-rikyu"
+ },
+ "hama_house": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2019-09-06_Hama-riky%C5%AB_Garden_01.jpg/960px-2019-09-06_Hama-riky%C5%AB_Garden_01.jpg",
+  "title": "2019-09-06 Hama-rikyū Garden 01.jpg",
+  "lic": "CC BY-SA 2.0",
+  "alt": "Thatched tea house and green garden with skyline"
+ },
+ "taiko_solo": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20%C2%AA_Festa_do_Imigrante_%2818629759049%29.jpg/960px-20%C2%AA_Festa_do_Imigrante_%2818629759049%29.jpg",
+  "title": "20ª Festa do Imigrante (18629759049).jpg",
+  "lic": "CC BY 2.0",
+  "alt": "A drummer playing a large taiko drum (general example, not the venue)"
+ },
+ "taiko_group": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Grandmaster_Seiichi_Tanaka_%26_the_San_Francisco_Taiko_Dojo_%2867f93180-669b-4afc-99fe-5dd020ad296a%29.jpg/960px-Grandmaster_Seiichi_Tanaka_%26_the_San_Francisco_Taiko_Dojo_%2867f93180-669b-4afc-99fe-5dd020ad296a%29.jpg",
+  "title": "Grandmaster Seiichi Tanaka & the San Francisco Taiko Dojo (67f93180-669b-4afc-99fe-5dd020ad296a).jpg",
+  "lic": "Public domain",
+  "alt": "Taiko drummers playing on stage (general example, not the venue)"
+ },
+ "himiko_far": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%22Himiko%22_Tokyo_Cruise_Boat_%40_Sumida_River_%40_Tsukishima_Island_%40_Tokyo_%289493079356%29.jpg/960px-%22Himiko%22_Tokyo_Cruise_Boat_%40_Sumida_River_%40_Tsukishima_Island_%40_Tokyo_%289493079356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "\"Himiko\" Tokyo Cruise Boat @ Sumida River @ Tsukishima Island @ Tokyo (9493079356).jpg",
+  "lic": "CC BY 2.0",
+  "alt": "Tokyo Cruise boat Himiko on the Sumida river"
+ },
+ "himiko": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tokyo_Cruise_Ship_Himiko.jpg/960px-Tokyo_Cruise_Ship_Himiko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "Tokyo Cruise Ship Himiko.jpg",
+  "lic": "CC BY-SA 3.0",
+  "alt": "Tokyo Cruise Ship Himiko on the river"
+ },
+ "waterbus": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Water_buses_Hotaluna_and_Himiko_201604.jpg/960px-Water_buses_Hotaluna_and_Himiko_201604.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "Water buses Hotaluna and Himiko 201604.jpg",
+  "lic": "CC BY-SA 3.0",
+  "alt": "Water buses Hotaluna and Himiko on the river"
+ },
+ "hama_bridge": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tokio_Hamarikyu-Garten-20091017-RM-141110.jpg/960px-Tokio_Hamarikyu-Garten-20091017-RM-141110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "Tokio Hamarikyu-Garten-20091017-RM-141110.jpg",
+  "lic": "CC BY-SA 4.0",
+  "alt": "Stone path across the pond in Hama-rikyu gardens"
+ },
+ "street": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Koenhondori_shopping_street_asakusa_2014.jpg/960px-Koenhondori_shopping_street_asakusa_2014.jpg",
+  "title": "Koenhondori shopping street asakusa 2014.jpg",
+  "lic": "CC BY-SA 4.0",
+  "alt": "A side street in Asakusa with shop awnings"
+ },
+ "r_imahan": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bowl_of_sukiyaki_closeup.jpg/960px-Bowl_of_sukiyaki_closeup.jpg",
+  "title": "Bowl of sukiyaki closeup.jpg",
+  "lic": "CC BY 2.0",
+  "alt": "Sukiyaki pot with beef, tofu and vegetables"
+ },
+ "r_daikokuya": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tempura_restaurant_by_clanchou_in_Asakusa%2C_Tokyo.jpg/960px-Tempura_restaurant_by_clanchou_in_Asakusa%2C_Tokyo.jpg",
+  "title": "Tempura restaurant by clanchou in Asakusa, Tokyo.jpg",
+  "lic": "CC BY 2.0",
+  "alt": "Daikokuya tempura restaurant front in Asakusa, with a short line outside"
+ },
+ "r_yoshikami": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Yoshikami_asakusa_2014.jpg/960px-Yoshikami_asakusa_2014.jpg",
+  "title": "Yoshikami asakusa 2014.jpg",
+  "lic": "CC BY-SA 4.0",
+  "alt": "Yoshikami yoshoku restaurant on a corner in Asakusa"
+ },
+ "r_maekawa": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Galaxy-A53-5G_Food-Photos_026.jpg/960px-Galaxy-A53-5G_Food-Photos_026.jpg",
+  "title": "Galaxy-A53-5G Food-Photos 026.jpg",
+  "lic": "CC BY 4.0",
+  "alt": "Grilled eel over rice in a red bowl"
+ },
+ "r_sometaro": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Monjayaki_2.jpg/960px-Monjayaki_2.jpg",
+  "title": "Monjayaki 2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "alt": "Savory pancake being cooked on a table grill"
  }
 }
