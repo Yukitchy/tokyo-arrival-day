@@ -15,7 +15,7 @@ def route_link(stops):
             + ('&waypoints=' + '%7C'.join(s[1:-1]) if len(s) > 2 else '') + '&travelmode=transit')
 def mailto(subject, body):
     q = lambda s: urllib.parse.quote(s, safe='')
-    return f'mailto:icchan417@gmail.com?subject={q(subject)}&body={q(body)}'
+    return f'mailto:japantour@muse.ai?subject={q(subject)}&body={q(body)}'
 
 HOTEL = 'Hotel Blossom Hibiya Tokyo'
 PLANS = [
